@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 
 const here = path.dirname(fileURLToPath(import.meta.url))
 const clientPath = path.join(here, '..', 'client.js')
-const code = readFileSync(clientPath, 'utf8')
+const code = readFileSync(clientPath, 'utf8').replace(/\r\n?/g, '\n')
 
 let passed = 0
 async function test(name, fn) {
