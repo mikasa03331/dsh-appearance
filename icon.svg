@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <clipPath id="dsh-appearance-front-clip">
+      <rect x="14" y="14" width="15.5" height="15.5" rx="4.2"/>
+    </clipPath>
+  </defs>
+  <rect x="7" y="7" width="15.5" height="15.5" rx="4.4" fill="#C9DDF4"/>
+  <rect x="10.2" y="10.2" width="15.5" height="15.5" rx="4.4" fill="#6F9FCF"/>
+  <rect x="14" y="14" width="15.5" height="15.5" rx="4.2" fill="#2E5D94"/>
+  <g clip-path="url(#dsh-appearance-front-clip)">
+    <circle cx="24.9" cy="19" r="1.9" fill="#F1BE5A"/>
+    <path d="M14 30.6 18.3 25.6l2.7 2.4 2.2-2.1 5.8 5.3v4.3h-15v-4.9Z" fill="#EAF4FF"/>
+    <path d="M14 30.6 18.3 25.6l2.7 2.4 2.2-2.1 5.8 5.3" stroke="#FFFFFF" stroke-opacity=".55" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="14" y="14" width="15.5" height="15.5" rx="4.2" stroke="#BBD7F2" stroke-opacity=".55" stroke-width=".8"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Appearance",
+    "description": "Under Settings → Appearance, set background colours for 1 home (chat home), 2 sidebar, and 3 Settings; upload a global chat background image or set a separate image for each chat, layered over the background colour with adjustable opacity (0%–100%). Adjust chat text size (10–22 px, synced with the content font size in Settings → General); hold Ctrl and scroll the mouse wheel to zoom the whole page, and press Ctrl + 0 to reset to 100%. Colours and images are stored under DSH_HOME/storages/dsh_appearance and shared across authenticated browsers; page zoom is stored only in this browser. Images support JPG, PNG and WebP, are compressed automatically, and must be 4 MB or smaller. Disabling the plugin stops applying custom colours, background images and page zoom; chat text size is a native DSH preference and remains."
+  }
+}

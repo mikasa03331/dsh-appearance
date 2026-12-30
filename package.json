@@ -1,0 +1,66 @@
+{
+  "name": "@local/dsh-appearance",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Appearance settings for DSH: home, sidebar and Settings background colours, global and per-chat background images with adjustable opacity, chat text size, and Ctrl+wheel page zoom.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mikasa03331/dsh-appearance.git"
+  },
+  "homepage": "https://github.com/mikasa03331/dsh-appearance#readme",
+  "bugs": {
+    "url": "https://github.com/mikasa03331/dsh-appearance/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "appearance",
+    "theme",
+    "background"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "scripts": {
+    "test": "node tests/manifest.test.mjs && node tests/store.test.mjs && node tests/client.test.mjs && node tests/rpc.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

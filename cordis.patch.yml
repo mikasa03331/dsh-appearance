@@ -1,0 +1,5 @@
+# DSH appearance bundle. Colours, chat background images and zoom preferences
+# are owned by this plugin under $DSH_HOME/storages/dsh_appearance.
+- insert:
+    - id: dsh-appearance
+      name: '@local/dsh-appearance'
